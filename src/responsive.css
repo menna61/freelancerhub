@@ -1,0 +1,150 @@
+.screen-scroll > div { padding: clamp(12px, 2.25vw, 32px); }
+.screen-scroll :is([data-name="Workspace"], [data-node-id="221:295"]) { align-items: flex-start; }
+.screen-scroll [data-name="Flowly / Dashboard Sidebar"] { width: clamp(178px, 16.6vw, 239px); }
+.screen-scroll [data-name="Dashboard Navbar"] { position: relative; }
+.mobile-nav-toggle { display: none; }
+
+.screen-scroll :is([data-name="Client metrics"], [data-name="Project metrics"], [data-name="Invoice totals"], [data-name="Project summary"], [data-name="Folders"], [data-node-id="221:303"]) {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.screen-scroll :is([data-name="Client metrics"], [data-name="Project metrics"], [data-name="Invoice totals"], [data-name="Project summary"], [data-name="Folders"], [data-node-id="221:303"]) > * {
+  min-width: 0;
+  width: 100%;
+}
+.screen-scroll :is([data-name="Folder identity"], [data-name="Project identity"], [data-name="Metric overview"]) p { white-space: normal; overflow-wrap: anywhere; }
+.screen-scroll [data-node-id="221:303"] img { max-width: 100%; }
+.screen-scroll [data-node-id="221:328"] { display: grid; grid-template-columns: minmax(0, 1.94fr) minmax(0, 1fr); }
+.screen-scroll [data-node-id="221:430"] { display: grid; grid-template-columns: minmax(0, .9fr) repeat(2, minmax(0, 1fr)); }
+.screen-scroll :is([data-node-id="221:328"], [data-node-id="221:430"], [data-name="Project detail columns"], [data-name="Calendar and agenda"], [data-name="Messaging workspace"]) > * { width: 100%; min-width: 0; }
+.screen-scroll [data-name="Project detail columns"] { display: grid; grid-template-columns: minmax(0, 1.76fr) minmax(0, 1fr); }
+.screen-scroll [data-name="Calendar and agenda"] { display: grid; grid-template-columns: minmax(0, 2.45fr) minmax(0, 1fr); }
+.screen-scroll [data-name="Calendar grid"] { min-height: 530px; }
+.screen-scroll [data-name="Messaging workspace"] { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr); }
+.screen-scroll :is([data-name="Message bubble"], [data-name="Shared attachment"]) { max-width: 100%; }
+.screen-scroll :is([data-name="Message bubble"], [data-name="Shared attachment"]) p { white-space: normal; overflow-wrap: anywhere; }
+.screen-scroll :is([data-node-id="223:7590"], [data-node-id="223:7609"], [data-node-id="223:7628"]) {
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) auto auto;
+}
+.screen-scroll :is([data-node-id="223:7590"], [data-node-id="223:7609"], [data-node-id="223:7628"]) p { white-space: normal; }
+.screen-scroll :is([data-node-id="223:7590"], [data-node-id="223:7609"], [data-node-id="223:7628"]) > div:nth-child(2) > :first-child { min-width: 0; flex: 1; }
+.screen-scroll [data-node-id="223:7885"] { width: 100%; padding-bottom: 12px; }
+.screen-scroll [data-node-id="223:7885"] > [data-name="Button"] { margin-left: 0; justify-self: end; }
+.screen-scroll [data-node-id="223:7885"] > [data-name="Container"] { max-width: calc(100% - 145px); }
+.screen-scroll [data-node-id="223:7885"] > [data-name="Container"] p { white-space: normal; }
+.screen-scroll [data-node-id="223:7885"] > [data-name="Container"] > * { width: 100%; }
+.screen-scroll :is([data-name="Directory toolbar"], [data-name="Project portfolio toolbar"], [data-name="Files toolbar"], [data-name="Invoice toolbar"], [data-name="Calendar toolbar"]) {
+  gap: 12px;
+  flex-wrap: wrap;
+  height: auto;
+  min-height: 68px;
+  padding-block: 12px;
+}
+.screen-scroll :is([data-name="Directory controls"], [data-name="Project filters"], [data-name="File filters"], [data-name="Invoice filters and search"]) {
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.screen-scroll [data-name="Input container"] { max-width: 100%; }
+
+.screen-scroll [data-table-line] > * { min-width: 0; flex: 1 1 0; }
+.screen-scroll [data-table-line] > :first-child { flex-grow: 2.2; }
+.screen-scroll [data-table-line="clients"] > :nth-child(2) { flex-grow: 2; }
+.screen-scroll [data-table-line="projects"] > :nth-child(5) { flex-grow: 1.5; }
+.screen-scroll [data-table-line] > :last-child { flex: 0 0 72px; }
+.screen-scroll [data-table-line="files"] > :last-child { flex-basis: 92px; }
+.screen-scroll [data-table-line] > * p { white-space: normal; overflow-wrap: anywhere; }
+.screen-scroll [data-table-line] [data-name="File details"],
+.screen-scroll [data-table-line] [data-name="Invoice details"],
+.screen-scroll [data-table-line] [data-name="Identity"] { min-width: 0; flex-shrink: 1; }
+
+@media (max-width: 1340px) {
+  .screen-scroll [data-node-id="221:328"] { grid-template-columns: minmax(0, 1fr) minmax(310px, .65fr); }
+  .screen-scroll [data-node-id="221:430"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .screen-scroll [data-node-id="221:430"] > :last-child { grid-column: 1 / -1; }
+  .screen-scroll :is([data-node-id="221:303"], [data-name="Folders"]) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 1100px) {
+  .screen-scroll :is([data-node-id="221:328"], [data-name="Project detail columns"], [data-name="Calendar and agenda"]) { grid-template-columns: minmax(0, 1fr); }
+  .screen-scroll [data-node-id="223:7748"] { padding-bottom: 10px; }
+  .screen-scroll [data-name="Calendar details"] { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .screen-scroll [data-name="Calendar details"] > * { width: 100%; min-width: 0; }
+  .screen-scroll :is([data-name="Client metrics"], [data-name="Project metrics"], [data-name="Invoice totals"], [data-name="Project summary"]) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .screen-scroll :is([data-name="Project row 1"], [data-name="Project row 2"]) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .screen-scroll [data-table-head] { display: none; }
+  .screen-scroll [data-filter-row][data-table-line]:not([data-filter-hidden="true"]) {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    height: auto;
+    padding: 16px;
+  }
+  .screen-scroll [data-filter-row][data-table-line] > * { width: auto; min-width: 0; overflow: visible; }
+  .screen-scroll [data-filter-row][data-table-line] > [data-column-label]:not(:first-child, :last-child) { display: flex; align-items: flex-start; flex-direction: column; gap: 2px; }
+  .screen-scroll [data-filter-row][data-table-line] > [data-column-label]:not(:first-child, :last-child)::before { content: attr(data-column-label); font-size: 11px; color: var(--text-secondary); }
+}
+
+@media (max-width: 800px) {
+  .screen-scroll > div { gap: 16px; }
+  .screen-scroll [data-name="Dashboard Navbar"] { height: 64px; padding: 8px 12px 8px 58px; }
+  .screen-scroll [data-name="Dashboard Navbar"] > :first-child { flex: 0 1 140px; min-width: 0; }
+  .screen-scroll [data-name="Dashboard Navbar"] > :first-child img { max-width: none; }
+  .screen-scroll [data-name="Right / Utilities & profile"] { gap: 8px; }
+  .screen-scroll :is([data-name="Profile details"], [data-name="Utility divider"], [data-name="User profile"] [data-name="ChevronDown"]) { display: none; }
+  .mobile-nav-toggle { display: grid; place-items: center; position: absolute; z-index: 2; top: calc(clamp(12px, 2.25vw, 32px) + 12px); left: calc(clamp(12px, 2.25vw, 32px) + 10px); width: 40px; height: 40px; background: var(--surface-secondary); border-radius: 10px; cursor: pointer; }
+  .screen-scroll :is([data-name="Workspace"], [data-node-id="221:295"]) { flex-direction: column; }
+  .screen-scroll :is([data-name="Workspace"], [data-node-id="221:295"]) > :last-child { width: 100%; }
+  .screen-scroll [data-name="Flowly / Dashboard Sidebar"] { display: none; width: 100%; height: auto; padding: 12px; }
+  .screen-scroll[data-nav-open="true"] [data-name="Flowly / Dashboard Sidebar"] { display: flex; }
+  .screen-scroll [data-name="Flowly / Dashboard Sidebar"] > :not(:first-child) { display: none; }
+  .screen-scroll [data-name="Navigation links"] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 600px) {
+  .screen-scroll [data-name="Dashboard Navbar"] > :first-child { flex: 0 1 114px; transform: scale(.8); transform-origin: left center; }
+  .screen-scroll [data-name="Notifications & messages"] { gap: 6px; }
+  .screen-scroll [data-name="Notifications & messages"] > [data-name="Messages"] { display: none; }
+  .screen-scroll :is([data-name$=" header"], [data-node-id="221:298"]) { flex-wrap: wrap; gap: 12px; height: auto; }
+  .screen-scroll :is([data-name="Page title"], [data-name="Title"], [data-name="Project heading"], [data-node-id="221:298"]) p { white-space: normal; }
+  .screen-scroll :is([data-name="Page title"], [data-name="Title"], [data-name="Project heading"]) { min-width: 0; max-width: 100%; }
+  .screen-scroll :is([data-node-id="221:430"], [data-name="Messaging workspace"], [data-name="Calendar details"], [data-name="Project row 1"], [data-name="Project row 2"]) { grid-template-columns: minmax(0, 1fr); }
+  .screen-scroll [data-name="Conversation inbox"] { height: auto; }
+  .screen-scroll [data-name="Conversations"] { max-height: 230px; overflow-y: auto; }
+  .screen-scroll [data-name="Open conversation"] { height: min(720px, 85svh); }
+  .screen-scroll [data-name="Calendar grid"] { min-height: 330px; }
+  .screen-scroll [data-name="Calendar grid"] [data-name^="Event"] { width: 100%; min-width: 0; }
+  .screen-scroll [data-name="Calendar grid"] p { max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+  .screen-scroll [data-name="Calendar toolbar"] { padding-inline: 12px; }
+  .screen-scroll [data-name="Calendar toolbar"] p { white-space: normal; }
+  .screen-scroll [data-name="Calendar grid"] [role="button"] { padding-inline: 3px; }
+  .screen-scroll [data-name="Folders"] > * { padding: 12px; }
+  .screen-scroll [data-filter-row][data-table-line]:not([data-filter-hidden="true"]) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .screen-scroll [data-filter-row][data-table-line] > :first-child { grid-column: 1 / -1; }
+  .screen-scroll :is([data-node-id="223:7590"], [data-node-id="223:7609"], [data-node-id="223:7628"]) { grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto; gap: 8px; }
+  .screen-scroll :is([data-node-id="223:7590"], [data-node-id="223:7609"], [data-node-id="223:7628"]) > :nth-child(2) { grid-column: 1; grid-row: 2; }
+  .screen-scroll :is([data-node-id="223:7590"], [data-node-id="223:7609"], [data-node-id="223:7628"]) > :nth-child(3) { grid-column: 2; grid-row: 1; }
+  .screen-scroll :is([data-node-id="223:7590"], [data-node-id="223:7609"], [data-node-id="223:7628"]) > :nth-child(4) { grid-column: 2; grid-row: 2; }
+  .screen-scroll [data-node-id="221:303"] > * { min-height: 126px; padding-inline: 10px; }
+  .screen-scroll [data-node-id="221:303"] p { white-space: normal; }
+  .screen-scroll :is([data-node-id="221:832"], [data-node-id="222:864"], [data-node-id="222:889"], [data-node-id="222:915"]) { flex-wrap: wrap; gap: 3px; }
+  .screen-scroll :is([data-node-id="221:832"], [data-node-id="222:864"], [data-node-id="222:889"], [data-node-id="222:915"]) > div { width: auto; max-width: 100%; align-items: flex-start; }
+  .screen-scroll [data-node-id="221:303"] > * { height: auto; }
+  .screen-scroll [data-node-id="221:430"] > * { height: auto; }
+  .screen-scroll [data-node-id="223:7941"] { flex: 0 0 auto; padding-bottom: 16px; }
+  .screen-scroll :is([data-node-id="223:7590"], [data-node-id="223:7609"], [data-node-id="223:7628"]) > :first-child > :last-child { flex: 1 1 auto; width: auto; min-width: 0; }
+  .screen-scroll :is([data-node-id="223:7590"], [data-node-id="223:7609"], [data-node-id="223:7628"]) > :first-child > :last-child > * { width: 100%; height: auto; }
+  .screen-scroll :is([data-node-id="223:7590"], [data-node-id="223:7609"], [data-node-id="223:7628"]) > :nth-child(3) p { white-space: nowrap; }
+  .screen-scroll [data-name="Metric value"] { min-width: 0; flex-shrink: 1; }
+  .screen-scroll [data-name="Metric value"] p { overflow-wrap: normal; }
+  .screen-scroll :is([data-name="Client metrics"], [data-name="Project metrics"], [data-name="Invoice totals"], [data-name="Project summary"]) > * { height: auto; min-height: 126px; padding: 12px; }
+  .screen-scroll :is([data-name="Client metrics"], [data-name="Project metrics"], [data-name="Invoice totals"], [data-name="Project summary"]) > * > p { white-space: normal; }
+  .screen-scroll [data-filter-row][data-table-line] > :last-child { justify-self: end; grid-column: 2; }
+  .screen-scroll [data-filter-row][data-table-line] > :nth-last-child(2) { padding-left: 0; }
+  .screen-scroll [data-name="Calendar grid"] [data-name^="Event"] { width: 9px; height: 9px; padding: 0; border-radius: 50%; outline: 1px solid var(--border-subtle); }
+  .screen-scroll [data-name="Calendar grid"] [data-name^="Event"] p { display: none; }
+  .screen-scroll [data-name="Milestone information"] { min-width: 0; flex-shrink: 1; }
+  .screen-scroll [data-name="Milestone details"] { min-width: 0; flex-shrink: 1; }
+  .screen-scroll [data-name="Milestone details"] p { white-space: normal; }
+  .screen-scroll [data-name="Milestone status and date"] { flex: 0 0 auto; width: auto; gap: 8px; }
+  .screen-scroll [data-name="Project title"] { flex-wrap: wrap; }
+}
